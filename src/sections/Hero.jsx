@@ -32,10 +32,8 @@ export default function Hero() {
             LinkedIn
           </a>
           <a
-            href={siteInfo.resumeUrl || '/resume.pdf'}
+            href="/resume.pdf"
             download="K Mukesh Kumar Resume.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
             className="btn btn-ghost"
           >
             Download Resume
