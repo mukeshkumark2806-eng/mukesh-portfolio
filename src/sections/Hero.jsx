@@ -31,8 +31,13 @@ export default function Hero() {
           >
             LinkedIn
           </a>
-          {/* TODO: Add your resume link to siteInfo.resumeUrl */}
-          <a href={siteInfo.resumeUrl || '#'} className="btn btn-ghost">
+          <a
+            href={siteInfo.resumeUrl || '/resume.pdf'}
+            download="K Mukesh Kumar Resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn btn-ghost"
+          >
             Download Resume
           </a>
         </div>

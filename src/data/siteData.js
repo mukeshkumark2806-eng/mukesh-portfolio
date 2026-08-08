@@ -5,7 +5,7 @@
 // ============================================================
 
 export const siteInfo = {
-  name: 'K. Mukesh Kumar',
+  name: 'K Mukesh Kumar',
   logo: 'MK',
   title: 'Computer Science & Design Student | AI/ML Enthusiast',
   tagline:
@@ -16,7 +16,7 @@ export const siteInfo = {
   email: 'mukeshkumar.k0628@gmail.com',
   github: 'https://github.com/mukeshkumark2806-eng',
   linkedin: 'https://www.linkedin.com/in/k-mukesh-kumar-264604402',
-  resumeUrl: '', // TODO: add your resume PDF link here after deployment
+  resumeUrl: '/resume.pdf',
 }
 
 export const navLinks = [

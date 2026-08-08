@@ -1,4 +1,4 @@
-# K. Mukesh Kumar — Portfolio
+# K Mukesh Kumar — Portfolio
 
 A clean, modern, responsive personal portfolio website built with **React + Vite + CSS**.
 
