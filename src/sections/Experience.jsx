@@ -4,17 +4,18 @@ import { experience } from '../data/siteData'
 
 export default function Experience() {
   return (
-    <section id="experience" className="section">
+    <section id="experience" className="section section--experience" data-reveal>
       <div className="container">
         <SectionHeading
+          index="05"
           eyebrow="Experience"
           title="Experience"
         />
-        <div className="experience-list">
-          {experience.map((item) => (
-            <ExperienceCard key={item.role} item={item} />
+        <ol className="timeline">
+          {experience.map((item, index) => (
+            <ExperienceCard key={item.role} item={item} index={index} />
           ))}
-        </div>
+        </ol>
       </div>
     </section>
   )
